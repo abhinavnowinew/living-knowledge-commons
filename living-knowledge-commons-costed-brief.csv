@@ -1,0 +1,59 @@
+Module,Design piece,Component,Cost line,Basis,Quantity,Technical engineering units (TEU),Unit rate (INR),Amount (INR),Envelope
+Module,Design piece,Component,Cost line,Basis,Quantity,Technical engineering units (TEU),Unit rate (INR),Amount (INR),Envelope
+WP1 Gap Discovery & Mapping,Participatory village atlas sprint,Co-design,Facilitation & walking audit,"4 villages × 2 days; two facilitators at ₹3,500/day",8,8,7000,56000,Village implementation
+WP1 Gap Discovery & Mapping,Participatory village atlas sprint,Coordination,Local knowledge stewards,4 villages × 2 days,8,0,1500,12000,Village implementation
+WP1 Gap Discovery & Mapping,Participatory village atlas sprint,Co-design,Community mapping circles,4 villages × 2 sessions × 15 people; refreshments and time,120,0,300,36000,Village implementation
+WP1 Gap Discovery & Mapping,Participatory village atlas sprint,Components & build,Field sheets & map printing,One field set per village,4,0,2500,10000,Village implementation
+WP1 Gap Discovery & Mapping,"Settlement, farm & forest resource layers",Documentation,GIS & spatial design,8 days,8,8,4500,36000,Design & validation
+WP1 Gap Discovery & Mapping,"Settlement, farm & forest resource layers",Testing & training,Field verification & data cleanup,6 days,6,6,2000,12000,Design & validation
+WP1 Gap Discovery & Mapping,"Settlement, farm & forest resource layers",Components & build,Map data & large-format printing,Village map sheets,1,0,6000,6000,Design & validation
+WP1 Gap Discovery & Mapping,Community verification & gap prioritisation,Co-design,Verification & prioritisation circles,One day per village: two facilitators + 15 participants,4,4,11500,46000,Village implementation
+WP1 Gap Discovery & Mapping,Community verification & gap prioritisation,Documentation,Synthesis & gap briefs,4 days,4,4,2500,10000,Village implementation
+WP1 Gap Discovery & Mapping,Community verification & gap prioritisation,Documentation,Translation & printing,Telugu summaries,1,1,4000,4000,Village implementation
+WP2 Experimentation Framework,Practice & input inventory with farmers,Co-design,Farmer dialogue facilitation,One day per village,4,4,3500,14000,Design & validation
+WP2 Experimentation Framework,Practice & input inventory with farmers,Coordination,Farmer time & refreshments,10 farmers × 4 villages,40,0,300,12000,Design & validation
+WP2 Experimentation Framework,Practice & input inventory with farmers,Documentation,Documentation & translation,4 days,4,4,1500,6000,Design & validation
+WP2 Experimentation Framework,Practice & input inventory with farmers,Components & build,Participatory materials,"Cards, charts, input samples",1,0,4000,4000,Design & validation
+WP2 Experimentation Framework,"Biochar, Jeevamrutha & vermicompost demonstration set",Components & build,Biochar kiln-drum & quench kit,1 starter kit per village,4,0,1500,6000,Village implementation
+WP2 Experimentation Framework,"Biochar, Jeevamrutha & vermicompost demonstration set",Components & build,Drava Jeevamrutham tank set (2 × 500 L + solar aerator),1 unit per village,4,0,3500,14000,Village implementation
+WP2 Experimentation Framework,"Biochar, Jeevamrutha & vermicompost demonstration set",Components & build,Ghana Jeevamrutham drum & inputs,1 unit per village,4,0,1500,6000,Village implementation
+WP2 Experimentation Framework,"Biochar, Jeevamrutha & vermicompost demonstration set",Components & build,Vermicompost bed starter (5 T capacity),"1 bed per village, co-built",4,0,2500,10000,Village implementation
+WP2 Experimentation Framework,"Biochar, Jeevamrutha & vermicompost demonstration set",Components & build,Community seed bank starter (indigenous varieties),1 seed bank shelf per village,4,0,1500,6000,Village implementation
+WP2 Experimentation Framework,"Biochar, Jeevamrutha & vermicompost demonstration set",Components & build,NPM shop starter (botanical inputs),1 natural pest management shop per village,4,0,1500,6000,Village implementation
+WP2 Experimentation Framework,"Biochar, Jeevamrutha & vermicompost demonstration set",Co-design,Co-design & training days,4 villages × 2 days,8,8,3500,28000,Village implementation
+WP2 Experimentation Framework,"Biochar, Jeevamrutha & vermicompost demonstration set",Coordination,Local stewards,4 villages × 6 days,24,0,1200,28800,Village implementation
+WP2 Experimentation Framework,"Biochar, Jeevamrutha & vermicompost demonstration set",Components & build,"Trial seed, millet, pulse & vegetable sets",4 villages,4,0,6000,24000,Village implementation
+WP3 Motivation & Incentives,Incentive tracking & fairness review,Documentation,Fairness tracking design,4 days,4,4,2500,10000,Commons-wide infrastructure
+WP3 Motivation & Incentives,Incentive tracking & fairness review,Co-design,Fairness review circles,One per village,4,4,6500,26000,Commons-wide infrastructure
+WP3 Motivation & Incentives,Incentive tracking & fairness review,Components & build,Simple incentive ledger setup,3 days,3,3,3000,9000,Commons-wide infrastructure
+WP3 Motivation & Incentives,Cross-village stewardship exchange,Coordination,Exchange travel & refreshments,"25 people × ₹500 + shared bus ₹8,000",1,0,20500,20500,Village implementation
+WP3 Motivation & Incentives,Cross-village stewardship exchange,Co-design,Facilitation & documentation,2 days,2,2,2500,5000,Village implementation
+WP4 Knowledge System,Village-controlled repository (pilot),Components & build,Repository configuration,8 days,8,8,5000,40000,Commons-wide infrastructure
+WP4 Knowledge System,Village-controlled repository (pilot),Documentation,First 120 records: ingestion & metadata,6 days,6,6,2000,12000,Commons-wide infrastructure
+WP4 Knowledge System,Village-controlled repository (pilot),Components & build,"Hosting, backups & domains",4 months,4,0,3000,12000,Commons-wide infrastructure
+WP4 Knowledge System,Village-controlled repository (pilot),Components & build,Consent flags & access groups,3 days,3,3,5000,15000,Commons-wide infrastructure
+WP4 Knowledge System,Knowledge steward kit & retrieval trials,Components & build,Steward field kits,2 stewards × 4 villages,8,0,2000,16000,Village implementation
+WP4 Knowledge System,Knowledge steward kit & retrieval trials,Testing & training,Steward onboarding,2 days; trainers + steward time,8,8,2300,18400,Village implementation
+WP4 Knowledge System,Knowledge steward kit & retrieval trials,Testing & training,Retrieval trials,One day per village: two facilitators + 8 participants,4,4,9200,36800,Village implementation
+WP4 Knowledge System,Knowledge steward kit & retrieval trials,Testing & training,Revision sprint,4 days,4,4,3000,12000,Village implementation
+WP5 Physical & Digital Interfaces,QR learning points & low-literacy learning boards,Components & build,Content & graphic design,5 days,5,5,3000,15000,Village implementation
+WP5 Physical & Digital Interfaces,QR learning points & low-literacy learning boards,Testing & training,Installation & field testing,One day per village,4,4,6000,24000,Village implementation
+WP5 Physical & Digital Interfaces,QR learning points & low-literacy learning boards,Documentation,Language & icon review,2 days,2,2,1500,3000,Village implementation
+WP5 Physical & Digital Interfaces,Field-worker offline forms & data packs,Components & build,Offline form design,4 days,4,4,3500,14000,Village implementation
+WP5 Physical & Digital Interfaces,Field-worker offline forms & data packs,Components & build,Offline app setup,4 days,4,4,5000,20000,Village implementation
+WP5 Physical & Digital Interfaces,Field-worker offline forms & data packs,Testing & training,Field testing,One day per village,4,4,2000,8000,Village implementation
+WP5 Physical & Digital Interfaces,Field-worker offline forms & data packs,Components & build,Data packs,4 villages × 4 months,16,0,750,12000,Village implementation
+WP6 Governance & Decisions,Institutional & rights mapping,Testing & training,Desk review & field verification,5 days,5,5,3000,15000,Design & validation
+WP6 Governance & Decisions,Institutional & rights mapping,Documentation,Institution mapping,4 days,4,4,2500,10000,Design & validation
+WP6 Governance & Decisions,Institutional & rights mapping,Documentation,Rights & legal reviewer,2 days,2,2,6000,12000,Design & validation
+WP6 Governance & Decisions,Consent assemblies & independent review,Co-design,Consent assemblies,One per village; refreshments + two facilitators,4,4,12000,48000,Village implementation
+WP6 Governance & Decisions,Consent assemblies & independent review,Documentation,Independent review,2 days,2,2,6000,12000,Village implementation
+WP6 Governance & Decisions,Consent assemblies & independent review,Documentation,Review & learning note,2 days,2,2,2500,5000,Village implementation
+WP7 Mapping & Field Pilot,Model Village Ambassadors — 1 FTE per village,Coordination,Model Village Ambassador stipend,4 villages × 1 FTE × 4 months,16,0,18000,288000,Village implementation
+WP7 Mapping & Field Pilot,Facilitator & knowledge steward training,Testing & training,Curriculum design,3 days,3,3,4000,12000,Design & validation
+WP7 Mapping & Field Pilot,Facilitator & knowledge steward training,Testing & training,Training delivery,2 trainers × 2 days,4,4,3500,14000,Design & validation
+WP7 Mapping & Field Pilot,Facilitator & knowledge steward training,Coordination,Participant time & refreshments,16 participants × 2 days,32,0,400,12800,Design & validation
+WP7 Mapping & Field Pilot,Facilitator & knowledge steward training,Components & build,Materials & translation,Workbooks and field cards,1,1,6000,6000,Design & validation
+WP7 Mapping & Field Pilot,Field pilot cycle & rework,Testing & training,Field pilot support,4 villages × 2 days × two facilitators,8,8,6000,48000,Village implementation
+WP7 Mapping & Field Pilot,Field pilot cycle & rework,Testing & training,Rework sprint,8 days across modules,8,8,4000,32000,Village implementation
+WP7 Mapping & Field Pilot,Field pilot cycle & rework,Testing & training,Feedback circles,4 villages × 12 participants,48,0,300,14400,Village implementation
