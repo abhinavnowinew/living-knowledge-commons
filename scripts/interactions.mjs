@@ -338,6 +338,7 @@ const csv = await fs.readFile(dlPath, 'utf8');
 const csvRows = csv.trim().split('\n');
 check(csvRows.length > 20 && !/Fabrication|power bank/i.test(csv), 'CSV brief downloads with costed lines', `${download.suggestedFilename()} · ${csvRows.length} lines`);
 check(csvRows[0].includes('Component') && csvRows[0].includes('Technical engineering units (TEU)'), 'CSV includes component and TEU columns', csvRows[0].slice(0, 120));
+check(/TOTAL PROGRAMME COST/.test(csvRows[csvRows.length - 1]), 'CSV bottom row is the total programme cost', csvRows[csvRows.length - 1].slice(0, 120));
 
 /* 10. monthly module costing breakdown */
 await page.locator('#month-plan').scrollIntoViewIfNeeded();
@@ -385,8 +386,8 @@ const timelineText = await text('.timeline');
 check(/december 2026/i.test(timelineText) && /march 2027/i.test(timelineText) && !/six months/i.test(timelineText), 'timeline covers December 2026 to March 2027', timelineText.slice(0, 160));
 const navLabels = await page.locator('.site-nav a').allInnerTexts();
 check(
-  navLabels.length === 6 && navLabels[0] === 'Atlas' && navLabels[1] === 'Budget' && navLabels[2] === 'Walkthrough' && navLabels[3] === 'Landscape' && navLabels[4] === 'cbMRV proof' && navLabels[5] === 'Biochar dMRV',
-  'nav has the six section links',
+  navLabels.length === 7 && navLabels[0] === 'Atlas' && navLabels[1] === 'Budget' && navLabels[2] === 'Regen dashboard' && navLabels[3] === 'Walkthrough' && navLabels[4] === 'Landscape' && navLabels[5] === 'cbMRV proof' && navLabels[6] === 'Biochar dMRV',
+  'nav has the seven section links',
   navLabels.join(' · '),
 );
 check((await page.locator('.model-village-card').count()) === 3, 'model village panel describes ecology, culture and regeneration');
@@ -397,6 +398,13 @@ check(forbidden.length === 0, 'no stale wording or removed citations', forbidden
 check(await page.evaluate(() => !!document.querySelector('#biochar #journeys')), 'cbMRV proof sits inside the biochar dMRV section');
 check((await page.locator('.pj-card').count()) === 6, 'six cbMRV practice journeys render');
 check((await page.locator('.pj-ambassador').count()) === 1, 'ambassador documentation band renders');
+
+/* 12. regeneration dashboard — MRV farm ops + soil tests + principles */
+check(await page.evaluate(() => !!document.getElementById('regen-dashboard')), 'regeneration dashboard section renders');
+check((await page.locator('#regen-dashboard table tbody tr').count()) === 8, 'farm operations MRV log shows eight operations');
+check((await page.locator('.indicator-card').count()) === 7, 'soil baseline shows seven diagnostic indicators');
+check((await page.locator('.abcd-card').count()) === 4, 'ABCD intervention framework shows four phases');
+check((await page.locator('.principle-card').count()) === 8, 'Regen10 and CBA principles show eight cards');
 for (const card of await page.locator('.pj-card').all()) {
   await card.scrollIntoViewIfNeeded();
   await wait(150);
@@ -408,8 +416,12 @@ const credits = await page.locator('.pj-photo figcaption a').evaluateAll((els) =
 check(credits.length === photos.length && credits.every((c) => /CC BY-SA 4\.0/.test(c.text) && /^https?:/.test(c.href)), 'every photo is credited CC BY-SA 4.0 with a source link', `${credits.length} credits`);
 check((await page.locator('.bc-invest').count()) === 0, 'budget-by-package section is removed');
 await page.locator('.site-nav a[href="#atlas"]').click();
-await wait(1300);
-check((await page.evaluate(() => window.scrollY)) < 200, 'nav Atlas returns to top map');
+let scrolled = false;
+for (let i = 0; i < 12; i++) {
+  await wait(500);
+  if ((await page.evaluate(() => window.scrollY)) < 200) { scrolled = true; break; }
+}
+check(scrolled, 'nav Atlas returns to top map');
 
 console.log('\nconsole errors:', errors.length, errors.slice(0, 5));
 const failed = results.filter((r) => !r.pass);

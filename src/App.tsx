@@ -3,6 +3,7 @@ import { ArrowDown, ArrowUpRight, BookOpen, Compass, Leaf, MapPin, Sparkles, Spr
 import { Atlas } from './components/Atlas';
 import { Walkthrough } from './components/Walkthrough';
 import { Landscape } from './components/Landscape';
+import { RegenerationDashboard } from './components/RegenerationDashboard';
 import { Ledger } from './components/Ledger';
 import { Biochar, type ComposerSeed } from './components/Biochar';
 import { TopoBackdrop } from './components/Decor';
@@ -28,6 +29,7 @@ const MODEL_VILLAGE_ICONS = [Leaf, BookOpen, Sprout];
 const NAV = [
   { href: '#atlas', label: 'Atlas' },
   { href: '#ledger', label: 'Budget' },
+  { href: '#regen-dashboard', label: 'Regen dashboard' },
   { href: '#walkthrough', label: 'Walkthrough' },
   { href: '#landscape', label: 'Landscape' },
   { href: '#journeys', label: 'cbMRV proof' },
@@ -331,6 +333,8 @@ export default function App() {
         <Walkthrough villageId={activeVillage} onVillageChange={setActiveVillage} />
 
         <Landscape />
+
+        <RegenerationDashboard />
 
         <Biochar
           observations={observations}

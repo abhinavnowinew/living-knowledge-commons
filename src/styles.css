@@ -8743,3 +8743,504 @@ ol {
     grid-template-columns: 1fr;
   }
 }
+
+/* =========================================================
+   Regeneration dashboard — MRV + soil tests + principles
+   ========================================================= */
+
+.regen-section {
+  padding: 0 0 48px;
+}
+
+.regen-mast-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.regen-mast h2 {
+  font-family: var(--font-display);
+  font-size: clamp(1.6rem, 2.6vw, 2.1rem);
+  font-weight: 430;
+  line-height: 1.08;
+  letter-spacing: -0.02em;
+  margin-top: 8px;
+}
+
+.regen-mast p {
+  max-width: 70ch;
+  margin-top: 10px;
+  color: #43554a;
+  font-size: 0.82rem;
+  line-height: 1.66;
+}
+
+.regen-block {
+  margin-top: 34px;
+}
+
+.regen-block-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 14px;
+}
+
+.regen-block-head > div {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+
+.regen-block-head h3 {
+  font-family: var(--font-display);
+  font-size: 1.25rem;
+  font-weight: 470;
+  line-height: 1.15;
+  letter-spacing: -0.01em;
+}
+
+.regen-block-head span {
+  color: #43554a;
+  font-size: 0.78rem;
+  line-height: 1.55;
+  max-width: 46ch;
+}
+
+.regen-footnote {
+  color: #6b7b70;
+  font-size: 0.72rem;
+  line-height: 1.6;
+  margin-top: 8px;
+}
+
+.regen-note {
+  display: inline-flex;
+  align-items: flex-start;
+  gap: 8px;
+  margin-top: 30px;
+  padding: 14px 16px;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: rgba(252, 249, 242, 0.6);
+  color: #43554a;
+  font-size: 0.76rem;
+  line-height: 1.66;
+}
+
+.regen-note svg {
+  flex: 0 0 auto;
+  margin-top: 2px;
+}
+
+/* ---------- MRV operations table ---------- */
+
+.table-wrap {
+  overflow-x: auto;
+  margin-bottom: 6px;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.76rem;
+  line-height: 1.5;
+}
+
+th,
+td {
+  text-align: left;
+  padding: 8px 10px;
+  border-bottom: 1px solid rgba(63, 111, 85, 0.12);
+}
+
+th {
+  background: rgba(63, 111, 85, 0.06);
+  color: #2f5a43;
+  font-family: var(--font-body);
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+td {
+  color: #3d4b42;
+}
+
+tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.status-chip {
+  display: inline-block;
+  min-width: 52px;
+  padding: 3px 8px;
+  border-radius: 999px;
+  font-size: 0.66rem;
+  font-weight: 700;
+  text-align: center;
+  letter-spacing: 0.04em;
+}
+
+/* ---------- Soil indicator cards ---------- */
+
+.indicator-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 11px;
+}
+
+.indicator-card {
+  padding: 13px 12px 12px;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: rgba(252, 249, 242, 0.7);
+}
+
+.indicator-head {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  margin-bottom: 8px;
+}
+
+.indicator-num {
+  display: grid;
+  width: 26px;
+  height: 26px;
+  place-items: center;
+  border-radius: 8px;
+  background: rgba(63, 111, 85, 0.12);
+  color: var(--laterite-deep);
+  font-family: var(--font-mono);
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.indicator-label {
+  font-family: var(--font-display);
+  font-size: 0.86rem;
+  font-weight: 550;
+  color: var(--ink);
+  line-height: 1.2;
+}
+
+.indicator-unit {
+  font-family: var(--font-mono);
+  font-size: 7px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  color: var(--muted);
+  text-transform: uppercase;
+}
+
+.indicator-what {
+  margin-top: 5px;
+  color: #43554a;
+  font-size: 0.72rem;
+  line-height: 1.5;
+}
+
+.indicator-compare {
+  margin-top: 10px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+}
+
+.compare-side {
+  padding: 7px 8px;
+  border-radius: 9px;
+  font-size: 0.7rem;
+  line-height: 1.45;
+}
+
+.compare-side.healthy {
+  background: rgba(63, 111, 85, 0.08);
+  color: #2f5a43;
+}
+
+.compare-side.degraded {
+  background: rgba(168, 60, 40, 0.08);
+  color: #8c3226;
+}
+
+.compare-side-title {
+  display: block;
+  font-family: var(--font-mono);
+  font-size: 6.5px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  opacity: 0.75;
+  margin-bottom: 2px;
+}
+
+.indicator-method {
+  margin-top: 10px;
+  border-top: 1px dashed var(--line);
+  padding-top: 7px;
+}
+
+.indicator-method small {
+  color: #6b7b70;
+  font-family: var(--font-mono);
+  font-size: 6.6px;
+  letter-spacing: 0.06em;
+}
+
+/* ---------- ABCD framework ---------- */
+
+.abcd-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.abcd-card {
+  padding: 13px 12px 12px;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: rgba(252, 249, 242, 0.7);
+}
+
+.abcd-head {
+  display: flex;
+  align-items: baseline;
+  gap: 7px;
+  margin-bottom: 8px;
+}
+
+.abcd-key {
+  display: grid;
+  width: 24px;
+  height: 24px;
+  place-items: center;
+  border-radius: 6px;
+  background: var(--laterite-deep);
+  color: var(--paper-3);
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 700;
+  flex: 0 0 auto;
+}
+
+.abcd-card h4 {
+  font-family: var(--font-display);
+  font-size: 0.95rem;
+  font-weight: 550;
+  line-height: 1.2;
+  letter-spacing: -0.01em;
+}
+
+.abcd-objective {
+  margin-top: 6px;
+  color: #43554a;
+  font-size: 0.72rem;
+  line-height: 1.5;
+}
+
+.abcd-list {
+  margin-top: 9px;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  gap: 5px;
+}
+
+.abcd-list li {
+  display: flex;
+  align-items: flex-start;
+  gap: 7px;
+  color: #3d4b42;
+  font-size: 0.72rem;
+  line-height: 1.5;
+}
+
+.abcd-list svg {
+  flex: 0 0 auto;
+  margin-top: 1px;
+  color: var(--moss);
+}
+
+/* ---------- Hydrological ---------- */
+
+.hydro-list {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 11px;
+}
+
+.hydro-card {
+  padding: 13px 12px;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: rgba(252, 249, 242, 0.7);
+}
+
+.hydro-card h4 {
+  font-family: var(--font-display);
+  font-size: 0.95rem;
+  font-weight: 550;
+  line-height: 1.2;
+}
+
+.hydro-card p {
+  margin-top: 6px;
+  color: #43554a;
+  font-size: 0.72rem;
+  line-height: 1.55;
+}
+
+/* ---------- Monitoring metrics ---------- */
+
+.metric-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 11px;
+}
+
+.metric-card {
+  padding: 14px 12px;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: rgba(252, 249, 242, 0.7);
+}
+
+.metric-card h4 {
+  font-family: var(--font-display);
+  font-size: 0.95rem;
+  font-weight: 550;
+  line-height: 1.2;
+}
+
+.metric-card p {
+  margin-top: 6px;
+  color: #43554a;
+  font-size: 0.72rem;
+  line-height: 1.55;
+}
+
+.metric-track {
+  margin-top: 10px;
+  border-top: 1px dashed var(--line);
+  padding-top: 7px;
+  display: flex;
+  align-items: baseline;
+  gap: 6px;
+}
+
+.metric-track-label {
+  font-family: var(--font-mono);
+  font-size: 6.6px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  color: var(--muted);
+  text-transform: uppercase;
+}
+
+.metric-track span {
+  font-size: 0.72rem;
+  color: #3d4b42;
+}
+
+/* ---------- Principles columns ---------- */
+
+.principle-columns {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+}
+
+.principle-column-head {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  margin-bottom: 10px;
+}
+
+.principle-column-head span {
+  font-family: var(--font-display);
+  font-size: 0.92rem;
+  font-weight: 550;
+  color: var(--ink);
+}
+
+.principle-card {
+  padding: 12px 12px 11px;
+  border: 1px solid var(--line);
+  border-radius: 13px;
+  background: rgba(252, 249, 242, 0.6);
+}
+
+.principle-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 6px;
+}
+
+.principle-card h4 {
+  font-family: var(--font-display);
+  font-size: 0.88rem;
+  font-weight: 550;
+  line-height: 1.25;
+}
+
+.principle-source {
+  font-family: var(--font-mono);
+  font-size: 6.8px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--muted);
+  flex: 0 0 auto;
+}
+
+.principle-card p {
+  margin-top: 5px;
+  color: #43554a;
+  font-size: 0.72rem;
+  line-height: 1.55;
+}
+
+@media (max-width: 900px) {
+  .indicator-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .abcd-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .hydro-list {
+    grid-template-columns: 1fr;
+  }
+  .metric-grid {
+    grid-template-columns: 1fr;
+  }
+  .principle-columns {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 560px) {
+  .indicator-grid {
+    grid-template-columns: 1fr;
+  }
+  .abcd-grid {
+    grid-template-columns: 1fr;
+  }
+  th,
+  td {
+    padding: 7px 8px;
+    font-size: 0.7rem;
+  }
+}

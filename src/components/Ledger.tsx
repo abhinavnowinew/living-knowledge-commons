@@ -167,10 +167,13 @@ function buildCsv(selected: string[]) {
   const rows: string[] = [
     ['Module', 'Design piece', 'Component', 'Cost line', 'Basis', 'Quantity', 'Technical engineering units (TEU)', 'Unit rate (INR)', 'Amount (INR)', 'Envelope', 'Tier'].map(esc).join(','),
   ];
+  let grandTotal = 0;
   modules.forEach((m) => {
     m.pieces.forEach((p) => {
       if (!set.has(p.id)) return;
       p.lines.forEach((l) => {
+        const amount = l.qty * l.rate;
+        grandTotal += amount;
         rows.push(
           [
             `WP${m.number} ${m.title}`,
@@ -181,7 +184,7 @@ function buildCsv(selected: string[]) {
             l.qty,
             lineTechUnits(l),
             l.rate,
-            l.qty * l.rate,
+            amount,
             ENVELOPES[p.envelope].label,
             TIER_LABEL[p.tier],
           ]
@@ -191,6 +194,7 @@ function buildCsv(selected: string[]) {
       });
     });
   });
+  rows.push(['', '', '', '', 'TOTAL PROGRAMME COST', '', '', '', grandTotal, '', ''].map(esc).join(','));
   return rows.join('\n');
 }
 
